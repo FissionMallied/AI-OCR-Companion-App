@@ -1,0 +1,41 @@
+# Build outputs & Visual Studio artifacts
+bin/
+obj/
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+*.user
+*.suo
+*.aps
+*.pdb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.VC.db
+*.VC.opendb
+
+# Large AI model weights & local portable binaries (downloaded separately)
+models/
+tools/
+
+# Runtime cache & temporary files
+cache/
+tmp/
+*.tmp
+*.meta.json
+config.ini
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
